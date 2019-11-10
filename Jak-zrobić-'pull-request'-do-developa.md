@@ -10,9 +10,9 @@
 # 2) Github
 
 ## 2.1) Otwieramy pull request na Github
-`[ Project ] -> [ Pull requests ] -> [ New pull request ]`
+`[ Project ] -> [ Pull requests ] -> [ New pull request ]`  
 
-## 2.2) Wystawiamy skąd i dokąd mergujemy 
+## 2.2) Wystawiamy skąd i dokąd mergujemy   
 
-base - dokąd - e.g. "develop"
-compare - skąd - e.g. "feature/implementedFeature"
+base - dokąd - e.g. "develop"  
+compare - skąd - e.g. "feature/implementedFeature"  
