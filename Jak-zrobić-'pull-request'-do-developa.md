@@ -14,7 +14,5 @@
 
 ## 2.2) Wystawiamy skąd i dokąd mergujemy 
 
-base - to, 
-compare - 
-
-**base:** develop <- 
+base - dokąd - e.g. "develop"
+compare - skąd - e.g. "feature/implementedFeature"
