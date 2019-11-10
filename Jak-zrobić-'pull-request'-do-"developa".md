@@ -20,5 +20,4 @@ compare - skąd - e.g. "feature/implementedFeature"
 
 ## 2.3) Tworzymy 'pull request'
 
-`[ Create pull request ]`  
-
+`[ Create pull request ]`   
