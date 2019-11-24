@@ -9,4 +9,4 @@ Release/Beta
 **feature**  
 all feature branches must be based on the **develop**
 
-![Branching strategy](https://github.com/AvgustPol/Kredek/blob/wiki_static_files/Images/Branching%20strategy.png?raw=true)
+![Branching strategy](https://github.com/AvgustPol/Kredek/blob/wiki_static_files/Images/Wiki/Branching%20strategy.png?raw=true)
